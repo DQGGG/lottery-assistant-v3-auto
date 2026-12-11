@@ -2,8 +2,8 @@ name: Update Lottery Data
 
 on:
   schedule:
-    # 北京时间每天 11:00 自动检查开奖数据（UTC 03:00）
-    - cron: "*/5 * * * *"
+    # 北京时间每天 09:25 自动检查开奖数据（UTC 01:25）
+   - cron: "25 1 * * *"
   workflow_dispatch: {}
 
 permissions:
